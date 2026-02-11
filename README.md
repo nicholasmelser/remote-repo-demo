@@ -5,9 +5,9 @@
 This repository demonstrates cloning, editing, committing, and pushing using Git
 
 ### Features
--Git cloning
--editing README
--committing changes
+- Git cloning
+- editing README
+- committing changes
 - Pushing to github
 
 ## Image
